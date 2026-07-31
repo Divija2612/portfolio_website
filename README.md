@@ -30,8 +30,10 @@ I’m a Computer Science student at St. Xavier’s College, Kolkata, passionate 
 
 ## 📂 Sections Included
 - About Me
+- Education
 - Experience & Leadership
 - Projects
+- Open Source
 - Skills
 - Contact
 
